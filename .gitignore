@@ -2,3 +2,5 @@ vital_downgrade_config.json
 *.vital
 *.vitalbank
 .DS_Store
+__pycache__/
+*.pyc
